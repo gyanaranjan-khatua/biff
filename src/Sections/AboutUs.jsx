@@ -1,28 +1,21 @@
 import React from "react";
-import aboutImg from "../assets/biff.png";
 
 function AboutUs() {
-  const content = `
-The Bhubaneswar International Film Festival (BIFF) is envisioned as a world-class cultural landmark that celebrates the art of cinema in its purest and most inspiring form. Hosted in the historic and culturally vibrant city of Bhubaneswar, BIFF serves as a global platform where filmmakers, artists, scholars, students, and cinephiles converge to honour the universal language of storytelling.
+ const content = `
+Bhubaneswar International Film Festival (BIFF) is held annually in the vibrant city of Bhubaneswar – the City of Temples, Odisha, envisioned as a world-class cultural landmark celebrating the art of cinema in its most inspiring form. BIFF is a globally curated platform for filmmakers, artists, scholars, students, and cinephiles, celebrating cultural diversity, indigenous heritage, historical narratives, social transformation, and the evolution of cinema from its earliest roots to contemporary innovations.
 
-BIFF is committed to bridging Odisha with the international film community by bringing global cinema to our state and presenting Odia cinema to the world. It provides a prestigious stage for acclaimed filmmakers, emerging talents, and independent storytellers to showcase their creative excellence.
+BIFF is committed to connecting Odisha with the global cinematic landscape by bringing the finest of world cinema to the state while showcasing the richness of Odia cinema—deeply rooted in India's cultural and artistic traditions—to the international stage.
 
-Since its inception, BIFF has been envisioned as a global cinematic platform deeply rooted in India’s cultural and artistic traditions. It creates a unified space where filmmakers and thinkers engage with powerful cinema that reflects humanity, heritage, innovation, and contemporary thought.
+The festival features curated screenings, masterclasses, panel discussions, retrospectives, and interactive sessions that promote film literacy, film appreciation, and critical analysis, inspiring the next generation of filmmakers and cinema enthusiasts.
 
-BIFF’s film curation focuses on culturally rich, aesthetically refined, and socially relevant works, carefully selected by experienced programmers and jury members.
+BIFF also highlights special curated selections of films that celebrate cultural diversity and heritage beyond competition. These include works by women filmmakers, folk and tribal language cinema, indigenous stories, children's films, and films that advocate for a sustainable future.
 
-Hosted in Bhubaneswar — the City of Temples and Cultural Capital of Odisha — the festival draws inspiration from a land shaped by ancient wisdom and artistic brilliance.
+A special tribute, "Classic Icons of Odia Cinema," honours and celebrates legendary filmmakers and artists whose vision and craftsmanship laid the foundation for Odia cinema.
 
-At BIFF, cinema becomes a dialogue—between cultures, generations, and ideas. The festival features screenings, discussions, masterclasses, and immersive experiences.
-
-BIFF also embraces the future of cinema by encouraging experimental forms, independent narratives, and emerging technologies including AI-driven filmmaking.
-
-More than a festival, BIFF is a cultural movement—a collective endeavour to nurture creativity, strengthen international bonds, and celebrate cinema as an art that unites humanity.
+BIFF — Preserving Heritage. Celebrating Cinema.
 `;
-
   return (
     <section className="w-full bg-[#f9fafb] py-16 md:py-20 px-4 md:px-8 lg:px-16">
-      
       {/* HEADER */}
       <div className="max-w-7xl mx-auto text-center mb-14">
         <h2 className="text-3xl md:text-5xl font-bold font-serif text-gray-900 mb-4">
@@ -33,41 +26,39 @@ More than a festival, BIFF is a cultural movement—a collective endeavour to nu
 
       {/* CONTENT */}
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
-        
         {/* LEFT */}
         <div className="space-y-6">
           <p className="text-gray-700 text-[16px] leading-7 whitespace-pre-line">
             {content.split("\n\n")[0]}
           </p>
 
-          {/* IMAGE */}
-          <div className="relative group rounded-2xl overflow-hidden shadow-xl">
-            <img
-              src={aboutImg}
-              alt="BIFF"
-              className="w-full h-[260px] sm:h-[320px] md:h-[380px] object-cover transition-transform duration-700 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+          {/* YouTube Video */}
+         <div className="relative overflow-hidden rounded-2xl shadow-2xl aspect-video border border-gray-200">
+  <iframe
+    className="absolute inset-0 w-full h-full"
+    src="https://www.youtube.com/embed/Nl3V_8QSwlo"
+    title="BIFF Official Video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+  />
+</div>
 
-            <div className="absolute bottom-4 left-4 text-white">
-              <p className="text-sm text-amber-300">Bhubaneswar</p>
-              <h3 className="text-lg font-semibold">
-                Cultural Capital of Odisha
-              </h3>
-            </div>
-          </div>
+      
         </div>
 
         {/* RIGHT */}
         <div className="space-y-5">
-          {content.split("\n\n").slice(1).map((para, index) => (
-            <p
-              key={index}
-              className="text-gray-700 text-[16px] leading-7"
-            >
-              {para}
-            </p>
-          ))}
+          {content
+            .split("\n\n")
+            .slice(1)
+            .map((para, index) => (
+              <p
+                key={index}
+                className="text-gray-700 text-[16px] leading-7"
+              >
+                {para}
+              </p>
+            ))}
         </div>
       </div>
     </section>

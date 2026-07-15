@@ -51,14 +51,14 @@ function Navbar() {
           About BIFF
         </Link>
       </li>
-      <li>
+      {/* <li>
         <Link
           to="/our-members"
           className="block px-5 py-2 hover:bg-[#f1ece3] hover:text-[#d4b98a] transition"
         >
           Our Members
         </Link>
-      </li>
+      </li> */}
     </ul>
   </div>
 </div>

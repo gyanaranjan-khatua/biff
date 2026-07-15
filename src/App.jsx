@@ -37,6 +37,7 @@ import Awards from "./Pages/Awards"
 import Schedule from "./Pages/Schedule"
 import DelegateRegistration from "./Pages/DelegateRegistration"
 import OurMembers from "./Pages/OurMembers"
+import FloatingPaymentButton from "./Components/FloatingPaymentButton"
 
 
 function App() {
@@ -81,6 +82,7 @@ function App() {
     <Route path="/our-members" element={<OurMembers/>}/>
     
 </Routes>
+<FloatingPaymentButton/>
    <FooterBIFF/>
 
      
