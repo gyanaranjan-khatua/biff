@@ -25,9 +25,10 @@ function Home() {
     <HeroSection/>
     <AboutSection/>
     <Bhubaneswar/>
+     <Vision/>
     <Mission/>
-    <Vision/>
-    <Program/>
+   
+    {/* <Program/> */}
     {/* <ContactPage/> */}
     <FAQSection/>
     <Contact/>

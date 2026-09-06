@@ -36,6 +36,7 @@ function InternationalCompetition() {
           {/* Button 1 */}
           <a
             href="/internationalrules.pdf"
+            download
             target="_blank"
             className="px-6 py-3 rounded-lg bg-yellow-500 text-black font-semibold hover:bg-yellow-400 transition text-center"
           >

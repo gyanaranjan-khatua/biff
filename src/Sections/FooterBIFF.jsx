@@ -13,6 +13,7 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import biffLogo from "../assets/logo.jpeg";
+import FloatingPaymentButton from "../Components/FloatingPaymentButton";
 
 function FooterBIFF() {
   const [open, setOpen] = useState(false); // ✅ popup state
@@ -31,7 +32,7 @@ function FooterBIFF() {
     { name: "Delegate Registration", href: "/delegate-registration" },
     { name: "Submission Guidelines", href: "/submission-guidelines" },
     { name: "Festival Schedule", href: "/schedule" },
-    { name: "Winners", href: "/winners" },
+    { name: "Winners", href: "/awards" },
     { name: "Contact Us", href: "/contact" },
   ];
 
@@ -45,7 +46,7 @@ function FooterBIFF() {
   ];
 
   return (
-    <footer className="relative bg-[#0b0b0d] text-yellow-400 border-t border-yellow-800 overflow-hidden">
+    <footer className="relative  bg-[#0b0b0d] text-yellow-400 border-t border-yellow-800 overflow-hidden">
       
       {/* Glow Background */}
 <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a] via-transparent to-transparent opacity-80 pointer-events-none"></div>
@@ -104,7 +105,7 @@ function FooterBIFF() {
           </h3>
 
           <div className="space-y-3 text-yellow-300 text-sm mb-6">
-            <p className="flex gap-2"><FaEnvelope /> info.biff2026@gmail.com</p>
+            <p className="flex gap-2"><FaEnvelope /> info@biff.co.in</p>
             <p className="flex gap-2"><FaPhoneAlt /> +91 9438157995</p>
             <p className="flex gap-2"><FaMapMarkerAlt /> Bhubaneswar, Odisha</p>
           </div>
@@ -121,73 +122,7 @@ function FooterBIFF() {
       </div>
 
       {/* PAYMENT BUTTON */}
-      <div className="relative z-20 flex justify-center mb-10">
-        <motion.button
-          onClick={() => setOpen(true)}   // ✅ OPEN POPUP
-          whileHover={{ scale: 1.08 }}
-          className="px-8 py-3 rounded-full bg-gradient-to-r from-yellow-500 to-yellow-600 text-black font-semibold shadow-lg"
-        >
-          Make a Payment
-        </motion.button>
-      </div>
-
-      {/* ✅ POPUP MODAL */}
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            className="fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center z-50"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-          >
-            <motion.div
-              initial={{ scale: 0.7, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.7, opacity: 0 }}
-              className="bg-[#111] border border-yellow-600 text-yellow-300 p-8 rounded-xl w-[90%] max-w-md shadow-[0_0_30px_rgba(255,215,0,0.3)] text-center relative"
-            >
-              
-              {/* Close Button */}
-              <button
-                onClick={() => setOpen(false)}
-                className="absolute top-3 right-4 text-yellow-400 hover:text-white text-xl"
-              >
-                ✕
-              </button>
-
-              <h2 className="text-xl font-bold text-yellow-400 mb-4">
-                Payment Details
-              </h2>
-
-              <p className="mb-2">
-                <strong>Name:</strong><br />
-                Bhubaneswar International Film Festival
-              </p>
-
-              <p className="mb-2">
-                <strong>Account Number:</strong><br />
-                6554971003
-              </p>
-
-              <p className="mb-4">
-                <strong>IFSC Code:</strong><br />
-                IDIB000P170
-              </p>
-              <p className="mb-4">
-                <strong>CIF:</strong><br />
-                3258097881
-              </p>
-
-              <button
-                onClick={() => setOpen(false)}
-                className="mt-3 px-6 py-2 bg-yellow-500 text-black rounded-full hover:bg-yellow-400 transition"
-              >
-                Close
-              </button>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+       <FloatingPaymentButton/>
 
       {/* Bottom */}
       <div className="border-t border-yellow-800 mx-6"></div>

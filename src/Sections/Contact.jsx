@@ -58,7 +58,7 @@ Message: ${form.message}`;
 
           <div>
             <h3 className="text-xl font-semibold mb-2">Email</h3>
-            <p className="text-lg">info.biff2026@gmail.com</p>
+            <p className="text-lg">info@biff.co.in</p>
           </div>
 
           <div>

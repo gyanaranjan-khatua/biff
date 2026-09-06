@@ -20,7 +20,7 @@ function Schedule() {
           <span className="text-amber-400 font-semibold">
             Bhubaneswar International Film Festival 2026
           </span>{" "}
-          will be unveiled soon.
+          will be held from 15th to 17th  October 2026 at  Odissi Research Centre
         </p>
 
         <p className="text-gray-400 mt-4 leading-relaxed">

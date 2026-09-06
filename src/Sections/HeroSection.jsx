@@ -5,9 +5,9 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 // Images (make sure these exist in your assets folder)
-import slide1 from "../assets/h1.jpeg";
-import slide2 from "../assets/biff.png";
-import slide3 from "../assets/h2.jpg"; // ✅ add one more image
+import slide1 from "../assets/hero1.jpeg";
+import slide2 from "../assets/hero2.jpeg";
+import slide3 from "../assets/hero3.jpeg"; // ✅ add one more image
 import logo from "../assets/logo2.jpeg"; // ✅ add one more image
 
 // ✅ NEW SLIDES CONTENT (your 3 taglines)
@@ -15,9 +15,9 @@ const slides = [
   {
     id: 1,
     image: slide1,
-    title: "BIFF 2026",
+    title: "BIFF 2026 1st Edition",
     heading: "BIFF 2026 — Where Global Cinema Meets Cultural Soul.",
-    text: "Film Entries Now Open | Submission Deadline: 3rd July 2026",
+    text: "Film Entries Now Open | Submission Deadline: 15th to 17th December,2026 | Odissi Research Centre",
     button: "Submit Film",
     link: "/submit",
   },
@@ -27,7 +27,7 @@ const slides = [
     title: "Bhubaneswar International Film Festival 2026",
     heading:
       "Bhubaneswar International Film Festival 2026 — Celebrating Stories Beyond Borders.",
-    text: "Call for Film Entries Open | Submit by 3rd July 2026",
+    text: "Call for Film Entries Open | Submit by  15th to 17th December,2026 | Odissi Research Centre",
     button: "Explore Festival",
     link: "/festival",
   },
@@ -37,7 +37,7 @@ const slides = [
     title: "BIFF 2026 Vision",
     heading:
       "BIFF 2026 — Inspiring Cinema, Connecting Cultures, Creating Futures.",
-    text: "Film Entry Deadline: 3rd July 2026 | Showcase Your Vision to the World",
+    text: "Film Entry Deadline: 15th to 17th December,  2026 | Showcase Your Vision to the World | Odissi Research Centre",
     button: "Apply Now",
     link: "/submit",
   },
@@ -80,7 +80,7 @@ export default function HeroSection() {
           />
 
           {/* Overlay */}
-          <div className="absolute inset-0 bg-[#0f172a]/80 backdrop-blur-sm flex flex-col items-center justify-center text-center px-4">
+          <div className="absolute inset-0 bg-[#0f172a]/50  flex flex-col items-center justify-center text-center px-4">
 
             {/* Subtitle */}
                       <img src={logo} alt="BIFF Logo" className="h-30 w-auto rounded-xl  object-contain drop-shadow-lg" />
